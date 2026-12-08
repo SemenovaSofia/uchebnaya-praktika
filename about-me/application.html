@@ -13,8 +13,11 @@
             <li><a href="college.html">Мой колледж</a></li>
             <li><a href="season.html">Любимое время года</a></li>
             <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Учебная заявка</a></li>
+            <li><a href="club.html">Учебный клуб</a></li>
         </ul>
     </nav>
+    <main>
 <h1>Заявка на учебный кружок</h1>
 <p>Это учебная форма. Вводите вымышленные данные. Заявка не сохраняется и не поступает организатору</p>
     <form action="application.html" method="get">
@@ -44,8 +47,8 @@
     <p><input id="offline" type="radio" name="format"
               value="offline" required>
         <label for="offline">В колледже</label></p>
-    <p><input id="offline" type="radio" name="format"
-              value="offline">
+    <p><input id="online" type="radio" name="format"
+              value="online">
         <label for="online">Дистанционно</label></p>
 </fieldset>
 <p>
@@ -58,7 +61,7 @@
     </select>
 </p>
 <p>
-    <input id="required" name="reminder" type="checkbox"
+    <input id="reminder" name="reminder" type="checkbox"
            value="yes">
     <label for="reminder">Добавить учебное напоминание</label>
 </p>
@@ -71,5 +74,6 @@
 <button type="submit">Отправить учебный пример</button>
 <button type="reset">Сбросить поля</button>
 </form>
+    </main>
 </body>
 </html>

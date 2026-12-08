@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный клуб</title>
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Обо мне</a></li>
+            <li><a href="hobby.html">Мои увлечения</a></li>
+            <li><a href="college.html">Мой колледж</a></li>
+            <li><a href="season.html">Любимое время года</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Учебная заявка</a></li>
+            <li><a href="club.html">Учебный клуб</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <h1>Учебный клуб</h1>
+        <section>
+        <h2>О клубе</h2>
+        <P>Наш учебный клуб создан для тех, кто хочет изучать программирование и создавать собственные сайты.</P>
+        </section>
+        <article>
+            <h2>Новости клуба</h2>
+            <p>В нашем клубе скоро начнутся новые занятия по HTML. Участики смогуть изучать создание сайтов и попробовать свои силы в программировании.</p>
+        </article>
+        <table>
+    <caption>Расписание встреч клуба</caption>
+    <thead>
+        <tr>
+            <th scope="col">День</th>
+            <th scope="col">Тема</th>
+            <th scope="col">Кабинет</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Понедельник</td>
+            <td>Основы HTML</td>
+            <td>101</td>
+        </tr>
+        <tr>
+            <td>Среда</td>
+            <td>Создание сайтов</td>
+            <td>103</td>
+        </tr>
+    </tbody>
+</table>
+<p>Все данные вымышленные и не сохраняются.</p>
+
+<form action="club.html" method="get">
+    <p>
+        <label for="student">Учебное имя:</label>
+        <input id="student" name="student" type="text" required>
+    </p>
+
+    <p>
+        <label for="topic">Направление:</label>
+        <select id="topic" name="topic" required>
+            <option value="">Выберите направление</option>
+            <option value="html">HTML</option>
+            <option value="git">Git</option>
+        </select>
+    </p>
+
+    <p>
+        <input id="reminder" name="reminder" type="checkbox" value="yes">
+        <label for="reminder">Добавить напоминание</label>
+    </p>
+
+    <button type="submit">Отправить заявку</button>
+</form>
+   
+    </main>
+    <footer>
+    <p>Автор: Семенова София. Учебная практика уп.09.</p>
+    </footer>
+</body>
+</html>
