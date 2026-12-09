@@ -1,0 +1,113 @@
+/*
+Палитра:
+фон страницы — #F4F7FB
+основной текст — #29364A
+заголовки — #294766
+ссылки — #0B5CAB
+акцент — #B05A75
+*/
+body { 
+    background-color: #F4F7FB;
+    color: #29364A;
+}
+p {color: rgb(0, 0, 0);}
+h1 {color: rgb(0, 0, 0);}
+.site-note {font-style: italic;}
+#top {letter-spacing: 0.03em;}
+.main-nav a {color: #294766}
+nav a:hover {color: #000000}
+.page-footer {
+    background-color: #a0b5c7c0;
+    padding: 15px;
+}
+
+.page-footer p {
+    text-align: center;
+}
+.external-link {
+    color: #B05A75;
+}
+h1, h2 {
+    color: #294766;
+}
+.club-news {
+    color: #B05A75;
+}
+.club-note {
+    color: #4e8a6c;
+}
+a:focus {
+    outline: 2px solid #B05A75;
+    outline-offset: 3px;
+}
+html {
+    font-size: 16px;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+}
+h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+p, li {
+    max-width: 70ch;
+}
+a {
+    color: #0B5CAB;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.15em;
+}
+a:visited {
+    color: #0B5CAB;
+}
+
+a:visited {color: #0B5CAB;}
+a:hover {color: #5e97c0c0;}
+a:focus-visible {
+    outline: 3px solid #020508;
+    outline-offset: 3xp;
+}/* Оформление компонентов */
+
+caption {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #294766;
+}
+
+legend {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #294766;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #56806B;
+}
+
+
+.site-note {
+    font-style: italic;
+}
+
+
+footer {
+    font-size: 0.9rem;
+}
+
+
+.lead {
+    font-size: 1.125rem;
+}
+
+
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}

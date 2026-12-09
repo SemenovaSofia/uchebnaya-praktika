@@ -5,12 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Обо мне — Семенова София</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
         <p>Учебный сайт студента ИС-2К-25</p>
-    <nav aria-label="Главное меню">
+    <nav class="main-nav" aria-label="Главное меню">
         <ul>
             <li><a href="index.html">Обо мне</a></li>
             <li><a href="hobby.html">Мои увлечения</a></li>
@@ -34,7 +35,7 @@
     <section aria-labelledby="about">
         <img src="img/me.jpg" alt="Фотография: Семенова София" width="300">
     <h2 id="about">Кто я</h2>
-    <p>Привет! Я София,<em>будущая мастерица в сфере ИТ-технологий</em></p>
+    <p class="lead">Привет! Я София,<em>будущая мастерица в сфере ИТ-технологий</em></p>
     <p>Студент группы ИС-2к-25, Чебоксарский экономико-технологический колледж.</p>
     </section>
     <section aria-labelledby="study">
@@ -53,14 +54,14 @@
     <p><em>Богданова</em></p>
     <h2>Полезные ссылки</h2>
     <ul>
-        <li><a href="https://developer.mozilla.org/ru/docs/Web/HTML/Reference" target="_blank"
+        <li><a class="external-link" href="https://developer.mozilla.org/ru/docs/Web/HTML/Reference" target="_blank"
         rel="noopener noreferrer">Справка по HTML</a></li>
-        <li><a href="https://chetk.info" target="_blank" rel="noopener noreferrer">Сайт колледжа</a></li>
-        <li><a href="wow_sof@icloud.com">Написать мне письмо</a></li>
+        <li><a class="external-link" href="https://chetk.info" target="_blank" rel="noopener noreferrer">Сайт колледжа</a></li>
+        <li><a class="external-link" href="wow_sof@icloud.com">Написать мне письмо</a></li>
     </ul>
 <p><a href="#top">Наверх</a></p>
     </main>
-    <footer>
+    <footer class="page-footer">
     <p>Автор: Семенова София. Учебная практика уп.09.</p>
     </footer>
 </body>
