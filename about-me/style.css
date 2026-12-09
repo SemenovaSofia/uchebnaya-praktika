@@ -111,3 +111,121 @@ footer {
 h1, h2, h3 {
     font-family: Arial, sans-serif;
 }
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+header, main, footer {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
+
+main {
+    padding-block: 2rem;
+}
+
+section {
+    margin-block: 2rem;
+}
+
+h1, h2, h3, p, ul, ol, figure {
+    margin-top: 0;
+}
+
+
+.main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav a {
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #9fb3c8;
+    border-radius: 0.35rem;
+}
+
+
+.card {
+    padding: 1rem;
+    border: 1px solid #c9d3dd;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.65rem;
+    border: 1px solid #aebdca;
+    text-align: left;
+}
+
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+input, select, textarea {
+    width: 100%;
+    max-width: 32rem;
+    padding: 0.55rem;
+    border: 1px solid #7d8d9c;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+button {
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.card-list .card {
+    flex: 1 1 15rem;
+}
+/* ===== Исправление расположения меню ===== */
+
+.main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+}
+
+.main-nav a {
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+}
