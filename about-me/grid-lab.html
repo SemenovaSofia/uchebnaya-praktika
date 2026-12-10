@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатория CSS Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul>
+                <li><a href="index.html">Обо мне</a></li>
+                <li><a href="hobby.html">Увлечения</a></li>
+                <li><a href="college.html">Колледж</a></li>
+                <li><a href="grid-lab.html" aria-current="page">CSS Grid</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Лаборатория CSS Grid</h1>
+
+        <p class="lead">
+            На этой странице я изучаю создание сеток
+            с помощью технологии CSS Grid.
+        </p>
+
+        <section>
+            <h2>Моя учебная сетка</h2>
+
+            <p>
+                Здесь представлены шесть элементов,
+                расположенных в три столбца.
+            </p>
+
+            <div class="grid-demo">
+                <div class="grid-item">HTML</div>
+                <div class="grid-item">CSS</div>
+                <div class="grid-item">Git</div>
+                <div class="grid-item">Flexbox</div>
+                <div class="grid-item">Grid</div>
+                <div class="grid-item grid-item-total">Моя учебная сетка</div>
+            </div>
+        </section>
+<section>
+    <h2>Именованные области</h2>
+
+    <div class="area-demo">
+        <header class="area-head">
+            <h3>Мой учебный проект</h3>
+            <p>Здесь находится заголовок учебной области.</p>
+        </header>
+
+        <div class="area-main">
+            <h3>Основное содержимое</h3>
+            <p>Здесь я изучаю HTML, CSS и создание сайтов.</p>
+            <p>CSS Grid помогает удобно располагать элементы на странице.</p>
+        </div>
+
+        <aside class="area-side">
+            <h3>Дополнительная информация</h3>
+            <p>Я учусь создавать красивые и удобные сайты.</p>
+        </aside>
+    </div>
+</section>
+    </main>
+
+    <footer class="page-footer">
+        <p>Автор: София. Учебная практика УП.09.</p>
+    </footer>
+</body>
+</html>
