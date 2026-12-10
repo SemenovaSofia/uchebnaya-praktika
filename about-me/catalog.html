@@ -10,18 +10,16 @@
 <body>
     <header>
         <nav class="main-nav" aria-label="Главное меню">
-            <ul>
-                <li><a href="index.html">Обо мне</a></li>
-                <li><a href="hobby.html">Увлечения</a></li>
-                <li><a href="college.html">Колледж</a></li>
-                <li><a href="catalog.html" aria-current="page">Каталог</a></li>
-                <li><a href="flex-lab.html">Flexbox</a></li>
-                <li><a href="grid-lab.html">CSS Grid</a></li>
-            </ul>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+        <li><a href="form-style-lab.html">Заявка</a></li>
+        <li><a href="project.html">Проект</a></li>
+    </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="top" class="page-container">
         <h1>Каталог учебных направлений</h1>
 
         <p class="lead">
@@ -33,6 +31,7 @@
         <div class="catalog-grid">
 
             <article class="product-card">
+                <span class="card-badge">Новинка</span>
                 <img src="img/htmlll.JPG" alt="HTML-код на экране редактора">
                 <h2>HTML</h2>
                 <p>Создание структуры и содержимого веб-страниц.</p>
@@ -44,6 +43,7 @@
             </article>
 
             <article class="product-card">
+                <span class="card-badge">Выбор группы</span>
                 <img src="img/cssss.png" alt="Пример оформления страницы с помощью CSS">
                 <h2>CSS</h2>
                 <p>Оформление страниц, настройка цветов, размеров и расположения элементов.</p>
@@ -66,6 +66,9 @@
             </article>
 
         </div>
+        <p class="back-to-top">
+    <a href="#top">Наверх</a>
+</p>
     </main>
 
     <footer class="page-footer">
