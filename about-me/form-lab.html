@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка формы</title>
+    <script src="js/form.js" defer></script>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        transition: 0.3s;
+    }
+
+    .dark {
+        background-color: #222;
+        color: white;
+    }
+
+    .error {
+        color: red;
+    }
+
+    .success {
+        color: green;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1>Регистрация студента</h1>
+
+    <form id="registration-form" novalidate>
+
+        <label for="student-name">Имя</label>
+        <input type="text" id="student-name">
+
+        
+
+        <label for="student-email">Email</label>
+        <input type="email" id="student-email">
+
+        
+
+        <label for="student-password">Пароль</label>
+        <input type="password" id="student-password">
+
+        
+
+        <button type="submit">Проверить данные</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <h2>Настройки пользователя</h2>
+
+    <button id="save-name">Сохранить имя</button>
+    <button id="show-name">Показать имя</button>
+    <button id="delete-name">Удалить имя</button>
+
+    <p id="saved-result"></p>
+<h3>Моя учебная группа</h3>
+
+<input type="text" id="group-input" placeholder="Введите название группы">
+
+<button id="save-group">Сохранить группу</button>
+<button id="show-group">Показать группу</button>
+
+<p id="group-result"></p>
+    <h2>Тема оформления</h2>
+
+    <button id="theme-btn">Переключить тему</button>
+<p id="theme-result"></p>
+<h2>Мои настройки</h2>
+
+<label for="language-input">Любимый язык программирования</label>
+<input type="text" id="language-input">
+
+<button id="save-language">Сохранить</button>
+<button id="load-language">Загрузить</button>
+<button id="clear-language">Очистить</button>
+
+<p id="language-result"></p>
+</body>
+</html>
